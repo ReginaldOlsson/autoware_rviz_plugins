@@ -1,0 +1,9 @@
+<library path="rviz_vignette_plugin">
+  <class name="rviz_vignette_plugin/ScreenVignette"
+         type="rviz_vignette_plugin::ScreenVignetteDisplay"
+         base_class_type="rviz_common::Display">
+    <description>
+      Full-screen red/green corner vignette overlay with quick alpha decay.
+    </description>
+  </class>
+</library>
